@@ -1,0 +1,85 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+<div class="homepage text-center">
+
+    <!-- 🔷 Hero Section -->
+    <section class="hero-section py-5 animate__animated animate__fadeInDown">
+        <h1 class="display-4 fw-bold text-gradient">Welcome to the Digital Book Library</h1>
+        <p class="lead mt-3">Your modern hub to explore, borrow, and manage books anytime, anywhere.</p>
+        <a href="/Books" class="btn btn-outline-info btn-lg mt-4 animate__animated animate__pulse animate__infinite">
+            <i class="bi bi-book-half me-1"></i> Browse Library
+        </a>
+    </section>
+
+    <!-- 🔷 Showcase Cards -->
+    <section class="container mt-5 animate__animated animate__fadeInUp">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card bg-dark text-light card-hover shadow-lg h-100">
+                    <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Books">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-bookshelf me-2"></i>Thousands of Books</h5>
+                        <p class="card-text">Browse an expansive collection ranging from classics to the latest tech titles.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-dark text-light card-hover shadow-lg h-100">
+                    <img src="https://images.unsplash.com/photo-1587614382346-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Digital Access">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-laptop me-2"></i>Online Access</h5>
+                        <p class="card-text">Manage books, categories, and authors all through an easy-to-use digital dashboard.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card bg-dark text-light card-hover shadow-lg h-100">
+                    <img src="https://images.unsplash.com/photo-1600488993349-7d1799457a2d?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Reports">
+                    <div class="card-body">
+                        <h5 class="card-title"><i class="bi bi-bar-chart-fill me-2"></i>Usage Insights</h5>
+                        <p class="card-text">Track borrowed books, availability, and generate reports instantly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔷 Features Section -->
+    <section class="container mt-5 pb-5 animate__animated animate__fadeInUp">
+        <h2 class="mb-4 text-gradient">Why Use Our Library System?</h2>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="feature-box p-4 rounded shadow-sm">
+                    <i class="bi bi-search display-5 text-info mb-3"></i>
+                    <h5>Smart Search</h5>
+                    <p>Find books quickly by title, author, or category.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box p-4 rounded shadow-sm">
+                    <i class="bi bi-shield-lock display-5 text-info mb-3"></i>
+                    <h5>Secure System</h5>
+                    <p>Secure admin access and safe data handling practices.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box p-4 rounded shadow-sm">
+                    <i class="bi bi-clock-history display-5 text-info mb-3"></i>
+                    <h5>Quick Tracking</h5>
+                    <p>Track issued/returned books with real-time stats.</p>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="feature-box p-4 rounded shadow-sm">
+                    <i class="bi bi-palette-fill display-5 text-info mb-3"></i>
+                    <h5>Modern UI</h5>
+                    <p>Clean, dark-themed interface with responsive design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</div>

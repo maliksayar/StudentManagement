@@ -1,0 +1,41 @@
+@page
+@model Razor_pages.Pages.Authors.IndexModel
+@{
+    ViewData["Title"] = "Authors";
+}
+
+<div class="text-center animate__animated animate__fadeInDown">
+    <h1 class="display-5 fw-bold text-gradient">Our Featured Authors</h1>
+    <p class="lead">Learn about the brilliant minds behind your favorite books.</p>
+</div>
+
+<div class="container mt-4 animate__animated animate__fadeInUp">
+    <a asp-page="Create" class="btn btn-primary mb-4">Add New Author</a>
+
+    <div class="row g-4">
+        @foreach (var author in Model.Authors)
+        {
+            <div class="col-md-4">
+                <div class="card bg-dark text-light h-100 card-hover shadow-lg text-center">
+                    @if (!string.IsNullOrEmpty(author.PhotoUrl))
+                    {
+                        <img src="@author.PhotoUrl"
+                             class="card-img-top author-img"
+                             alt="@author.Name"
+                             style="height: 200px; object-fit: cover;" />
+                    }
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            <i class="bi bi-person-circle me-1"></i> @author.Name
+                        </h5>
+                        <p class="card-text">@author.Bio</p>
+                        <a asp-page="Edit" asp-route-id="@author.Id"
+                           class="btn btn-sm btn-warning me-2">Edit</a>
+                        <a asp-page="Delete" asp-route-id="@author.Id"
+                           class="btn btn-sm btn-danger">Delete</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>

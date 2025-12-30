@@ -1,0 +1,138 @@
+/* General Styles */
+body {
+    background: #1e1e2f;
+    color: #f1f1f1;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🔷 Navbar Styles */
+.custom-navbar {
+    background: linear-gradient(to right, #232526, #414345);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+.nav-link {
+    color: #f8f9fa !important;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #00ffe0 !important;
+    transform: scale(1.05);
+}
+
+/* 🔷 Footer Styles */
+.custom-footer {
+    background: #111;
+    color: #ccc;
+    padding: 1rem 0;
+}
+
+.custom-footer a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.custom-footer a:hover {
+    color: #fff;
+}
+
+/* Text Gradient */
+.text-gradient {
+    background: linear-gradient(to right, #00ffe0, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+/* Homepage Enhancements */
+.text-gradient {
+    background: linear-gradient(to right, #00ffe0, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-section {
+    background: linear-gradient(145deg, #111, #1e1e2f);
+    padding: 4rem 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 10px 20px rgba(0, 255, 255, 0.1);
+}
+
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
+}
+
+.card img {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 2px solid #00ffe0;
+}
+
+.feature-box {
+    background-color: #2a2a3d;
+    color: #eee;
+    transition: all 0.3s ease;
+    border: 1px solid #333;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    background-color: #3a3a4f;
+    box-shadow: 0 12px 20px rgba(0, 255, 255, 0.1);
+}
+
+.btn-lg {
+    padding: 0.75rem 2rem;
+    font-size: 1.25rem;
+}
+.category-box {
+    background-color: #2a2a3d;
+    color: #eee;
+    transition: all 0.3s ease;
+    border: 1px solid #333;
+    text-align: center;
+}
+
+.category-box:hover {
+    transform: translateY(-5px);
+    background-color: #3a3a4f;
+    box-shadow: 0 12px 20px rgba(0, 255, 255, 0.1);
+}
+.author-img {
+    height: 220px;
+    object-fit: cover;
+    border-bottom: 2px solid #00ffe0;
+}
+
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
+}
+
+.text-gradient {
+    background: linear-gradient(to right, #00ffe0, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.text-gradient {
+    background: linear-gradient(to right, #00ffe0, #00bfff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 255, 255, 0.2);
+}
